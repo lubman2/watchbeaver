@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T11:27:49.502420",
+  "updated_at": "2026-12-16T05:58:31.670757",
   "stats": {
     "total_sources": 17,
-    "total_notices": 2248,
+    "total_notices": 2261,
     "total_attachments": 746,
     "total_matches": 7
   },
@@ -14,7 +14,7 @@
       "url": "https://brandysko.cz/vismo/zobraz_dok.asp?p1=1110&id_org=904&ud=1",
       "ofn_url": null,
       "category": "orp",
-      "last_checked_at": "2026-12-15T11:26:47.017419"
+      "last_checked_at": "2026-12-16T05:57:14.096815"
     },
     {
       "id": "ricany_orp",
@@ -23,7 +23,7 @@
       "url": "https://www.ricany.cz/radnice/uredni-deska/",
       "ofn_url": null,
       "category": "orp",
-      "last_checked_at": "2026-12-15T11:26:56.305883"
+      "last_checked_at": "2026-12-16T05:57:31.927810"
     },
     {
       "id": "kusk",
@@ -32,7 +32,7 @@
       "url": "https://stredoceskykraj.cz/web/urad/uredni-deska",
       "ofn_url": null,
       "category": "kraj",
-      "last_checked_at": "2026-12-15T11:27:26.759223"
+      "last_checked_at": "2026-12-16T05:58:02.217437"
     },
     {
       "id": "praha20",
@@ -41,7 +41,7 @@
       "url": "https://www.pocernice.cz/uredni-deska/",
       "ofn_url": null,
       "category": "praha",
-      "last_checked_at": "2026-12-15T11:27:28.754516"
+      "last_checked_at": "2026-12-16T05:58:04.488992"
     },
     {
       "id": "jirny",
@@ -50,7 +50,7 @@
       "url": "https://www.jirny.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:36.199784"
+      "last_checked_at": "2026-12-16T05:58:13.990314"
     },
     {
       "id": "sestajovice",
@@ -59,7 +59,7 @@
       "url": "https://www.sestajovice.cz/urad/uredni-deska",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:37.353784"
+      "last_checked_at": "2026-12-16T05:58:15.178843"
     },
     {
       "id": "nehvizdy",
@@ -68,7 +68,7 @@
       "url": "https://www.nehvizdy.cz/urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:38.326714"
+      "last_checked_at": "2026-12-16T05:58:16.926271"
     },
     {
       "id": "horousany",
@@ -77,7 +77,7 @@
       "url": "https://www.horousany.cz/seniori/urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:39.056849"
+      "last_checked_at": "2026-12-16T05:58:18.322050"
     },
     {
       "id": "radonice",
@@ -86,7 +86,7 @@
       "url": "https://www.radonice.cz/urad-obce/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:39.517216"
+      "last_checked_at": "2026-12-16T05:58:19.379231"
     },
     {
       "id": "svemyslice",
@@ -95,7 +95,7 @@
       "url": "https://www.svemyslice.cz/obec/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:41.336486"
+      "last_checked_at": "2026-12-16T05:58:21.084822"
     },
     {
       "id": "zapy",
@@ -104,7 +104,7 @@
       "url": "https://www.zapy.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:42.158722"
+      "last_checked_at": "2026-12-16T05:58:22.331303"
     },
     {
       "id": "jenstejn",
@@ -113,7 +113,7 @@
       "url": "https://www.jenstejn.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:43.636272"
+      "last_checked_at": "2026-12-16T05:58:24.380865"
     },
     {
       "id": "mochov",
@@ -122,7 +122,7 @@
       "url": "https://www.mochov.cz/obecni-urad/uredni-deska-1/?kshow=4",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:44.790478"
+      "last_checked_at": "2026-12-16T05:58:25.825014"
     },
     {
       "id": "cenia_eia",
@@ -131,7 +131,7 @@
       "url": "https://portal.cenia.cz/eiasea/view/eia100_cr",
       "ofn_url": null,
       "category": "state",
-      "last_checked_at": "2026-12-15T11:27:49.500032"
+      "last_checked_at": "2026-12-16T05:58:31.667549"
     },
     {
       "id": "celakovice",
@@ -140,7 +140,7 @@
       "url": "https://www.celakovice.cz/cs/samosprava/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:45.806958"
+      "last_checked_at": "2026-12-16T05:58:26.955636"
     },
     {
       "id": "lazne_tousen",
@@ -149,7 +149,7 @@
       "url": "https://www.laznetousen.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-15T11:27:47.004840"
+      "last_checked_at": "2026-12-16T05:58:28.760906"
     },
     {
       "id": "praha14",
@@ -158,7 +158,7 @@
       "url": "https://www.praha14.cz/uredni-deska/",
       "ofn_url": null,
       "category": "praha",
-      "last_checked_at": "2026-12-15T11:27:48.361197"
+      "last_checked_at": "2026-12-16T05:58:30.495062"
     }
   ],
   "matches": [
