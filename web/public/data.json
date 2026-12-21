@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-21T05:40:07.170850",
+  "updated_at": "2026-12-21T15:20:52.042059",
   "stats": {
     "total_sources": 17,
-    "total_notices": 2319,
-    "total_attachments": 773,
-    "total_matches": 8
+    "total_notices": 2348,
+    "total_attachments": 793,
+    "total_matches": 16
   },
   "sources": [
     {
@@ -14,7 +14,7 @@
       "url": "https://brandysko.cz/vismo/zobraz_dok.asp?p1=1110&id_org=904&ud=1",
       "ofn_url": null,
       "category": "orp",
-      "last_checked_at": "2026-12-21T05:39:15.341430"
+      "last_checked_at": "2026-12-21T15:18:48.969023"
     },
     {
       "id": "ricany_orp",
@@ -23,7 +23,7 @@
       "url": "https://www.ricany.cz/radnice/uredni-deska/",
       "ofn_url": null,
       "category": "orp",
-      "last_checked_at": "2026-12-21T05:39:16.395729"
+      "last_checked_at": "2026-12-21T15:18:58.888179"
     },
     {
       "id": "kusk",
@@ -32,7 +32,7 @@
       "url": "https://stredoceskykraj.cz/web/urad/uredni-deska",
       "ofn_url": null,
       "category": "kraj",
-      "last_checked_at": "2026-12-21T05:39:46.727938"
+      "last_checked_at": "2026-12-21T15:19:29.462827"
     },
     {
       "id": "praha20",
@@ -41,7 +41,7 @@
       "url": "https://www.pocernice.cz/uredni-deska/",
       "ofn_url": null,
       "category": "praha",
-      "last_checked_at": "2026-12-21T05:39:49.035525"
+      "last_checked_at": "2026-12-21T15:19:31.832932"
     },
     {
       "id": "jirny",
@@ -50,7 +50,7 @@
       "url": "https://www.jirny.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:51.334558"
+      "last_checked_at": "2026-12-21T15:19:33.878023"
     },
     {
       "id": "sestajovice",
@@ -59,7 +59,7 @@
       "url": "https://www.sestajovice.cz/urad/uredni-deska",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:52.881860"
+      "last_checked_at": "2026-12-21T15:20:22.008133"
     },
     {
       "id": "nehvizdy",
@@ -68,7 +68,7 @@
       "url": "https://www.nehvizdy.cz/urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:53.841778"
+      "last_checked_at": "2026-12-21T15:20:23.105754"
     },
     {
       "id": "horousany",
@@ -77,7 +77,7 @@
       "url": "https://www.horousany.cz/seniori/urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:54.930128"
+      "last_checked_at": "2026-12-21T15:20:24.003727"
     },
     {
       "id": "radonice",
@@ -86,7 +86,7 @@
       "url": "https://www.radonice.cz/urad-obce/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:55.738275"
+      "last_checked_at": "2026-12-21T15:20:24.390661"
     },
     {
       "id": "svemyslice",
@@ -95,7 +95,7 @@
       "url": "https://www.svemyslice.cz/obec/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:57.699146"
+      "last_checked_at": "2026-12-21T15:20:26.972012"
     },
     {
       "id": "zapy",
@@ -104,7 +104,7 @@
       "url": "https://www.zapy.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:39:58.994710"
+      "last_checked_at": "2026-12-21T15:20:28.160842"
     },
     {
       "id": "jenstejn",
@@ -113,7 +113,7 @@
       "url": "https://www.jenstejn.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:40:00.386849"
+      "last_checked_at": "2026-12-21T15:20:29.667735"
     },
     {
       "id": "mochov",
@@ -122,7 +122,7 @@
       "url": "https://www.mochov.cz/obecni-urad/uredni-deska-1/?kshow=4",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:40:01.517140"
+      "last_checked_at": "2026-12-21T15:20:45.913030"
     },
     {
       "id": "cenia_eia",
@@ -131,7 +131,7 @@
       "url": "https://portal.cenia.cz/eiasea/view/eia100_cr",
       "ofn_url": null,
       "category": "state",
-      "last_checked_at": "2026-12-21T05:40:07.167923"
+      "last_checked_at": "2026-12-21T15:20:52.038095"
     },
     {
       "id": "celakovice",
@@ -140,7 +140,7 @@
       "url": "https://www.celakovice.cz/cs/samosprava/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:40:02.785463"
+      "last_checked_at": "2026-12-21T15:20:47.123657"
     },
     {
       "id": "lazne_tousen",
@@ -149,7 +149,7 @@
       "url": "https://www.laznetousen.cz/obecni-urad/uredni-deska/",
       "ofn_url": null,
       "category": "neighbor",
-      "last_checked_at": "2026-12-21T05:40:04.231877"
+      "last_checked_at": "2026-12-21T15:20:48.779702"
     },
     {
       "id": "praha14",
@@ -158,10 +158,162 @@
       "url": "https://www.praha14.cz/uredni-deska/",
       "ofn_url": null,
       "category": "praha",
-      "last_checked_at": "2026-12-21T05:40:05.903327"
+      "last_checked_at": "2026-12-21T15:20:50.521599"
     }
   ],
   "matches": [
+    {
+      "id": 16,
+      "keyword": "Zeleneč",
+      "snippet": "...1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Da 1 Da  Horní Počernice Jirny Klánovice Zeleneč DS.m DS.m BU BI.a BI.a BI.a BI.a BI.a DS.m BI.a BI.a BI.a BI.a BI.a DS.m BI.a DS.m DS.m DS.m BI.a BI.a BI.a BI.a BI.a BI.a BI.a DS.m BI.a BI.a DS.m B...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:20:22",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2343,
+      "notice_title": "538876 Z3 05 KOV (3 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-05-kov.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 05 KOV (3 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-05-kov.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 15,
+      "keyword": "Zeleneč",
+      "snippet": "...\" \" \"\"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\"\"\"\"\"\"\"\"\" \" \" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \"\"\" \" \" \" \" \" \" \" \" \" \" \" \"  Horní Počernice Jirny Klánovice Zeleneč DS.f DS.f BU BI.a BI.a BI.a BI.a BI.a DS.f BI.a BI.a BI.a BI.a BI.a DS.f BI.a DS.f DS.f DS.f BI.a BI.a BI.a BI.a BI.a BI.a BI.a DS.f BI.a BI.a DS.f B...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:20:16",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2342,
+      "notice_title": "538876 Z3 02 Z (3 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-02-z.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 02 Z (3 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-02-z.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 14,
+      "keyword": "Zeleneč",
+      "snippet": "...Õ Õ Õ Õ Õ Õ ÕÕ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ Õ ÕÕ Õ Õ Õ Õ Õ Õ Õ ÕÕÕÕÕ Õ Õ Õ Õ Õ Õ Õ ÕÕ Õ Õ Õ ÕÕ Õ Õ Õ Horní Počernice Jirny Klánovice Zeleneč DS.m DS.m BU BI.a BI.a BI.a BI.a BI.a DS.m BI.a BI.a BI.a BI.a BI.a DS.m BI.a DS.m DS.m DS.m BI.a BI.a BI.a BI.a BI.a BI.a BI.a DS.m BI.a BI.a DS.m B...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:20:11",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2341,
+      "notice_title": "538876 Z3 02 HLV (3 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-02-hlv.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 02 HLV (3 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-02-hlv.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 13,
+      "keyword": "Zeleneč",
+      "snippet": "...\" \" \" \" \" \" \" \" \" \"\" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" \" Horní Počernice Jirny Klánovice Zeleneč Z.35 T.5 Z.29 Z.15 Z.85 Z.84 Z.14b Z.14a Z.11 Z.12 Z.106 Z.28 T.3 Z.63 K.76 K.76 Z.45 Z.75 Z.71 K.55 Z.56 Z.18 Z.24 Z.31 Z.38 K.2 K.4 K.9 K.13 K.20 K...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:20:06",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2340,
+      "notice_title": "538876 Z3 01 ZCU (2 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-01-zcu.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 01 ZCU (2 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-01-zcu.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 12,
+      "keyword": "Zeleneč",
+      "snippet": "...1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Ca1 Da 1 Da  Horní Počernice Jirny Klánovice Zeleneč Propojen dalnic eD11 a silnice III/33310 D11 110kV VÝKRES TECHNICKÉ A DOPRAVNÍ INFRASTRUKTURY DATUM 2026 ČÍSLO VÝKRESU 04 MĚŘÍTKO 1 : 5 000a a --a a...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:20:02",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2339,
+      "notice_title": "538876 Z3 04 TIDI (2 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-04-tidi.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 04 TIDI (2 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-04-tidi.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 11,
+      "keyword": "Zeleneč",
+      "snippet": "...bě.   28   Změnou č.1 je vymezena plocha pro realizaci trvalého sběrného dvora u kruhového objezdu na  severu sídla podél komunikace II/611 směrem na Zeleneč.  PROTIHLUKOVÁ OPATŘENÍ  Obsah podkapitoly byl převzat z původní kapitoly E.1 – Hygiena životního prostředí, z ustanovení  týkajících se protihlukový...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:19:58",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2338,
+      "notice_title": "538876 Z3 priloha k oduvodneni (2 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-priloha-k-oduvodneni.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 priloha k oduvodneni (2 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-priloha-k-oduvodneni.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 10,
+      "keyword": "Zeleneč",
+      "snippet": "...Horní Počernice Jirny Klánovice Zeleneč VD.11 VD.7 VD.9 VD.13 VD.15 VD.14 VD.85 VD.3 VD.1 VD.16 VD.82 VD.10 VD.79 VD.87 VD.89 VD.80 VD.90 VD.8 VD.81 VD.5 VN.19 VT.91 VT.22 VU.63 VU.86 VU.60...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:19:53",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2337,
+      "notice_title": "538876 Z3 03 VPS (2 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-03-vps.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 03 VPS (2 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-03-vps.pdf",
+      "ocr_applied": 0
+    },
+    {
+      "id": 9,
+      "keyword": "Zeleneč",
+      "snippet": "...osobě.  V. Změnou č.1 je vymezena plocha pro realizaci trvalého sběrného dvora u kruhového objezdu na severu  sídla podél komunikace II/611 směrem na Zeleneč.  I. Návrh komunikačního propojení III/33310 a dálnice D11 bude představovat zdroj nových emisí z  dopravy, které budou protihlukovým opatřením odstr...",
+      "source_context": "attachment",
+      "created_at": "2026-12-21 15:19:50",
+      "notified_telegram": 0,
+      "notified_email": 0,
+      "notice_id": 2336,
+      "notice_title": "538876 Z3 text (1 MB)",
+      "notice_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-text.pdf",
+      "posted_at": null,
+      "source_id": "sestajovice",
+      "source_name": "Obec Šestajovice",
+      "source_category": "neighbor",
+      "attachment_filename": "538876 Z3 text (1 MB).pdf",
+      "attachment_url": "https://www.sestajovice.cz/www/files/uredni-deska/538876-z3-text.pdf",
+      "ocr_applied": 0
+    },
     {
       "id": 8,
       "keyword": "Zeleneč",
